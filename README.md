@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-## Check out 
+# Check out 
 
 [2bme.tech](https://www.2bme.tech)
 <!--
